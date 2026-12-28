@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JARYQ BASPANA</title>
+<meta name="claude:search" content="Landing page of JARYQ BASPANA, a mortgage support company in Astana, in Kazakh and Russian. Visitors tick what stops them from buying a home and send it to WhatsApp, see clients with their keys, founders, partner banks, payment terms and the office address. Navy and blue brand style.">
+<meta name="description" content="Астанада ипотекамен баспана алуға көмектесеміз: 8 банк бойынша талдау, кілт алғанға дейін сүйемелдеу. Кеңседегі алғашқы кеңес тегін.">
+<!-- Превью ссылки в WhatsApp. Если домен будет другой, замените адрес в двух строках ниже -->
+<meta property="og:url" content="https://jaryqbaspana.github.io/">
+<meta property="og:title" content="JARYQ BASPANA: ипотекамен пәтер алуға көмектесеміз">
+<meta property="og:description" content="Мақұлданбаса, төлемді 100% қайтарамыз. Кеңседегі алғашқы кеңес тегін.">
+<meta property="og:image" content="https://jaryqbaspana.github.io/og.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--navy:#0a1a3f;--navy2:#13285a;--blue:#1554d6;--sky:#6db4ee;--pale:#eef4fd;--ink:#0a1a3f;--soft:#4a5878;--line:#d5e0f2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1{font-size:clamp(34px,4.3vw,50px);line-height:1.07;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:19px;line-height:1.3;font-weight:700}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible+span{outline:3px solid var(--sky);outline-offset:3px}
+.band{padding:clamp(52px,7vw,96px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.navy{background:var(--navy);color:#fff}
+.pale{background:var(--pale)}
+.lead{color:var(--soft);max-width:62ch;margin-top:14px}
+.navy .lead{color:#c3d1ec}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border:0;border-radius:12px;background:var(--blue);color:#fff;font:700 17px/1.2 Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#0f45b4}
+.btn svg{width:22px;height:22px;flex:none}
+
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:12px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:28px}
+header img{width:104px;height:auto}
+nav{display:flex;gap:24px;margin-left:auto;font-size:15px}
+nav a{text-decoration:none;color:#c3d1ec;padding:10px 0}
+nav a:hover{color:#fff}
+.lang{display:flex;border:1px solid #3a5088;border-radius:10px;overflow:hidden}
+.lang button{min-width:52px;min-height:44px;border:0;background:none;color:#c3d1ec;font:700 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+
+.hero{padding-top:clamp(32px,5vw,64px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .lead{font-size:19px;margin:20px 0 28px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:28px}
+.facts b{display:block;font-size:clamp(24px,2.6vw,32px);line-height:1.15;font-weight:800;color:var(--sky)}
+.facts span{display:block;margin-top:4px;color:#c3d1ec;font-size:15px;line-height:1.35}
+.hero small{display:block;margin-top:14px;color:#c3d1ec;font-size:15px}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;transform:rotate(-4deg)}
+.wall li:nth-child(3n+2){margin-top:26px;margin-bottom:-26px}
+.pol{background:#fff;padding:7px 7px 24px;border-radius:3px;box-shadow:0 12px 26px #0006}
+.pol img,.keys img{width:100%;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 100%}
+
+.me{display:none}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.duo .pol{padding:10px 10px 14px;transform:rotate(-3deg)}
+.duo .pol+.pol{transform:rotate(3deg) translateY(16px)}
+.duo img{aspect-ratio:4/5;object-position:50% 20%}
+.duo figcaption{padding-top:12px;color:var(--ink);font-size:20px;font-weight:700;text-align:center}
+.duo figcaption a{display:block;margin-top:2px;color:var(--blue);font-size:14px;font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+.duo p{grid-column:1/-1;margin-top:26px;color:#c3d1ec;text-align:center}
+@media(min-width:641px){.hero .wall,.founders{display:none}}
+
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;opacity:0}
+.pick span{display:flex;align-items:center;min-height:68px;height:100%;padding:14px 18px;border:2px solid var(--line);border-radius:12px;background:#fff;font-weight:700;line-height:1.3}
+.pick .wide{grid-column:1/-1}
+.pick label:hover span{border-color:var(--sky)}
+.pick input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.count{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 32px;align-items:end;margin-bottom:36px}
+.count b{font-size:clamp(88px,14vw,176px);line-height:.8;font-weight:800;letter-spacing:-.05em;color:var(--blue)}
+.keys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.keys img{border-radius:8px}
+.keys img:nth-child(14){object-position:50% 25%}
+.say{columns:3;column-gap:16px;margin-top:36px}
+.say blockquote{break-inside:avoid;margin-bottom:16px;padding:16px 20px;border-radius:4px 18px 18px 18px;background:var(--pale)}
+.note{margin-top:8px;color:var(--soft);font-size:14px}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:40px}
+.steps li{position:relative;padding:30px 20px 0 0;border-top:3px solid #3a5a9c}
+.steps li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--sky)}
+.steps p{margin-top:6px;color:#c3d1ec;font-size:16px}
+
+.pay{background:var(--blue);color:#fff}
+.pay b{display:block;margin-top:18px;font-size:clamp(68px,9vw,116px);line-height:1;font-weight:800;letter-spacing:-.04em}
+.pay p{max-width:46ch;margin-top:12px}
+.does{margin-top:14px}
+.does li{padding:16px 0 16px 34px;border-top:1px solid #5b87e6;font-weight:500;position:relative}
+.does li::before{content:"";position:absolute;left:3px;top:21px;width:15px;height:8px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.1fr);gap:24px;align-items:end}
+.who img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.who figcaption{margin-top:12px;font-weight:700}
+.who figcaption a{display:inline-block;padding:4px 0;font-weight:500;font-size:15px;color:var(--blue)}
+.who>div{align-self:center;padding-left:clamp(0px,2vw,28px)}
+.tight{padding-block:clamp(36px,4vw,56px)}
+.run{overflow-x:auto;scrollbar-width:none;margin:14px calc(50% - 50vw) 28px}
+.run::-webkit-scrollbar{display:none}
+.run:last-child{margin-bottom:0}
+.logos{display:flex;width:max-content}
+.logos li{flex:none;width:160px;margin-right:12px;background:#fff;border-radius:10px;overflow:hidden}
+
+.ans li{margin-top:12px;padding:14px 18px;border-radius:12px;background:#dbe8fc}
+.ans b{display:block}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.cases[hidden]{display:none}
+.cases article{padding:22px;border-radius:12px;background:var(--navy);color:#fff}
+.cases p{margin-top:8px;color:#c3d1ec}
+.bar.off{visibility:hidden}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;font-weight:500;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{padding:0 40px 22px 0;color:var(--soft);max-width:66ch}
+
+.visit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.go{display:grid;gap:12px;max-width:340px;margin-top:28px}
+.hint{margin-top:18px;color:var(--soft)}
+.hint[hidden],.next[hidden]{display:none}
+.next{display:grid;gap:12px;margin-top:24px}
+.line{background:none;padding:12px 10px;border:2px solid var(--blue);color:var(--blue);font-size:16px}
+.line:hover{background:#dbe8fc}
+.navy .line{border-color:#6f8fd0;color:#fff}.navy .line:hover{background:var(--navy2)}
+.plain{justify-self:center;padding:10px;font-weight:700;color:var(--blue)}
+.next .note{margin:0;text-align:center}
+.ask{font-size:19px;font-weight:700}
+.days{display:flex;gap:8px}
+.days .btn{flex:1 1 auto;padding:12px 8px;font-size:16px;white-space:nowrap}
+.days .btn[hidden]{display:none}
+.gis{background:#19aa1e;font-size:19px}
+.gis:hover{background:#148c18}
+.visit dl{margin:0}
+.visit dt{color:#9fb4da;font-size:15px}
+.visit dd{margin:2px 0 20px;font-size:19px;font-weight:700}
+.visit dd a{display:inline-block;padding:4px 0}
+footer{background:var(--navy);color:#9fb4da;padding:0 max(5vw,16px) 40px;font-size:14px}
+footer p{max-width:1180px;margin:auto;padding-top:22px;border-top:1px solid #2a4076}
+.bar{display:none}
+
+@media(max-width:900px){
+ nav{display:none}.lang{margin-left:auto}
+ .two,.visit{grid-template-columns:minmax(0,1fr)}
+ .say{columns:2}
+ .steps{grid-template-columns:minmax(0,1fr);margin-left:8px}
+ .steps li{border-top:0;border-left:3px solid #3a5a9c;padding:0 0 28px 28px}
+ .steps li:last-child{padding-bottom:0}
+ .steps li::before{top:4px;left:-10px}
+ .who{align-items:start;grid-template-columns:repeat(2,minmax(0,1fr))}.who>div{grid-column:1/-1;order:-1;padding:0}
+}
+@media(max-width:640px){
+ .hero .in{grid-template-columns:minmax(0,1fr)}
+ .duo{display:none}
+ .me{display:grid;gap:10px;margin-bottom:20px}
+ .me a{display:flex;align-items:center;gap:12px;text-decoration:none}
+ .me i{flex:none;padding:2.5px;border-radius:50%;background:linear-gradient(45deg,#feda75,#fa7e1e 28%,#d62976 58%,#962fbf 82%,#4f5bd5)}
+ .me img{width:50px;height:50px;border-radius:50%;border:2.5px solid var(--navy)}
+ .me b{display:block;font-size:16px;line-height:1.25}
+ .me em{display:block;font-style:normal;font-size:14px;line-height:1.35;color:#c3d1ec}
+ .wall{margin:8px 8px 20px}
+ .hero .btn{width:100%}
+ .pick{gap:10px}.pick span{padding:12px 14px;font-size:15px}
+ .go{max-width:none}
+ .count{grid-template-columns:minmax(0,1fr);gap:20px}
+ .keys{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .say{columns:1}
+ .who{gap:14px}.who figcaption{font-size:15px}.who figcaption a{font-size:13px}
+ .cases{grid-template-columns:minmax(0,1fr)}
+ .band{padding-block:44px}.tight{padding-block:32px}
+ h1{font-size:31px}.facts{margin-bottom:22px;gap:14px}
+ .hero{padding-top:24px}.hero .lead{font-size:17px;margin:16px 0 22px}
+ .wall li:nth-child(n+4){display:none}
+ .steps{margin-top:28px}.steps li{padding-bottom:20px}
+ .logos li{width:132px;margin-right:10px}
+ .bar{display:block;position:sticky;bottom:0;z-index:4;padding:10px 16px;background:#fff;border-top:1px solid var(--line)}
+ .bar .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.logos [aria-hidden]{display:none}}
+</style>
+</head>
+<body>
+<!-- Мәтін: қазақша HTML ішінде, орысша data-ru атрибутында. Основной номер WhatsApp меняется в скрипте внизу: PHONE. -->
+<header><div class="in">
+ <a href="#top" aria-label="JARYQ BASPANA"><img src="img/logo.png" alt="JARYQ BASPANA" width="480" height="180"></a>
+ <nav>
+  <a href="#clients" data-ru="Клиенты">Клиенттер</a>
+  <a href="#how" data-ru="Как работаем">Қалай жұмыс істейміз</a>
+  <a href="#price" data-ru="Оплата">Төлем</a>
+  <a href="#faq" data-ru="Вопросы">Сұрақтар</a>
+  <a href="#visit" data-ru="Контакты">Байланыс</a>
+ </nav>
+ <div class="lang" role="group" aria-label="Тіл / Язык">
+  <button id="l-kk" type="button" aria-pressed="true">Қаз</button>
+  <button id="l-ru" type="button" aria-pressed="false">Рус</button>
+ </div>
+</div></header>
+
+<main id="top">
+<section class="band navy hero"><div class="in">
+ <div>
+  <div class="me">
+   <a href="https://www.instagram.com/zhansultan_omirzhan"><i><img src="img/zface.webp" alt=""></i><span><b>zhansultan_omirzhan</b><em data-ru="Жансұлтан, основатель">Жансұлтан, негізін қалаушы</em></span></a>
+   <a href="https://www.instagram.com/aruzhan_uisunbay"><i><img src="img/aface.webp" alt=""></i><span><b>aruzhan_uisunbay</b><em data-ru="Аружан, основатель">Аружан, негізін қалаушы</em></span></a>
+  </div>
+  <h1 data-ru="Купите квартиру в ипотеку. Не одобрят — вернём 100% оплаты">Ипотекамен пәтер алыңыз. Мақұлданбаса, төлемді 100% қайтарамыз</h1>
+  <p class="lead" data-ru="Сравним 8 банков, подготовим заявку и доведём до ключей.">8 банкті салыстырып, өтінімді дайындап, кілтке дейін жеткіземіз.</p>
+  <ul class="facts">
+   <li><b data-ru="1 неделя">1 апта</b><span data-ru="обычно занимает наша работа">әдетте жұмысымыз осынша уақыт алады</span></li>
+   <li><b data-ru="185 семей">185 отбасы</b><span data-ru="уже получили ключи">кілтін алып қойды</span></li>
+  </ul>
+  <a class="btn" id="cta" href="#check" data-ru="Узнать, что мне подойдёт">Маған не сай келетінін білу</a>
+  <small data-ru="Первая консультация в офисе бесплатно: Астана, Сарайшық, 6. Работаем по договору с ТОО «Жарық-2017».">Кеңседегі алғашқы кеңес тегін: Астана, Сарайшық, 6. «Жарық-2017» ЖШС-мен келісімшарт жасаймыз.</small>
+ </div>
+ <div class="duo">
+  <figure class="pol"><img src="img/zhansultan.webp" alt="Жансұлтан Өміржанұлы"><figcaption>Жансұлтан<a href="https://www.instagram.com/zhansultan_omirzhan">@zhansultan_omirzhan</a></figcaption></figure>
+  <figure class="pol"><img src="img/aruzhan.webp" alt="Аружан Уйсунбай"><figcaption>Аружан<a href="https://www.instagram.com/aruzhan_uisunbay">@aruzhan_uisunbay</a></figcaption></figure>
+  <p data-ru="Основатели JARYQ BASPANA. Встретим вас сами и будем рядом до ключей.">JARYQ BASPANA негізін қалаушылар. Сізді өзіміз қарсы алып, кілтке дейін бірге боламыз.</p>
+ </div>
+ <ul class="wall">
+  <li class="pol"><img src="img/k1.webp" alt="Жаңа пәтердегі отбасы" data-ru-alt="Семья в новой квартире"></li>
+  <li class="pol"><img src="img/k2.webp" alt="Кілтін алған клиенттер" data-ru-alt="Клиенты получили ключи"></li>
+  <li class="pol"><img src="img/k6.webp" alt="Кілтін алған клиент" data-ru-alt="Клиентка получила ключи"></li>
+  <li class="pol"><img src="img/k5.webp" alt="Жаңа үйдің алдындағы клиенттер" data-ru-alt="Клиенты у нового дома"></li>
+  <li class="pol"><img src="img/k9.webp" alt="Кілтін алған клиент" data-ru-alt="Клиентка получила ключи"></li>
+  <li class="pol"><img src="img/k4.webp" alt="Кілтін алған клиент" data-ru-alt="Клиентка получила ключи"></li>
+ </ul>
+</div></section>
+
+<section class="band pale" id="check"><div class="in two">
+ <div>
+  <h2 data-ru="Что мешает вам купить квартиру?">Пәтер алуыңызға не кедергі?</h2>
+  <p class="lead" data-ru="Отметьте то, что про вас. Можно несколько. Мы посмотрим, какие варианты есть именно в вашей ситуации.">Өзіңізге қатыстысын белгілеңіз, бірнешеуін таңдауға болады. Дәл сіздің жағдайыңызда қандай жол бар екенін қараймыз.</p>
+ </div>
+ <form id="pick">
+  <div class="pick">
+   <label><input type="checkbox" id="p1"><span data-ru="Не прохожу по программе">Бағдарламаға өтпеймін</span></label>
+   <label><input type="checkbox" id="p2"><span data-ru="Маленький официальный доход">Ресми табысым аз</span></label>
+   <label><input type="checkbox" id="p3"><span data-ru="Нет первоначального взноса">Бастапқы жарнам жоқ</span></label>
+   <label><input type="checkbox" id="p4"><span data-ru="Большая кредитная нагрузка">Несие жүктемем жоғары</span></label>
+   <label><input type="checkbox" id="p5"><span data-ru="Уже есть жильё">Баспанам бар</span></label>
+   <label><input type="checkbox" id="p6"><span data-ru="Плохая кредитная история">Несие тарихым нашар</span></label>
+   <label class="wide"><input type="checkbox" id="p7"><span data-ru="Проблем нет, хочу выбрать программу">Кедергі жоқ, бағдарлама таңдағым келеді</span></label>
+  </div>
+  <ul class="ans" id="ans" aria-live="polite"></ul>
+  <p class="hint" id="hint" data-ru="Отметьте, что про вас, и мы сразу ответим.">Өзіңізге қатыстысын белгілеңіз, бірден жауап береміз.</p>
+  <div class="next" id="next" hidden>
+   <p class="ask" data-ru="Разберём это на консультации. Когда удобно прийти?">Мұны кеңесте талдаймыз. Қай күні келгеніңіз ыңғайлы?</p>
+   <div class="days">
+    <a class="btn" data-day="0" href="https://wa.me/77759798535" data-ru="Сегодня">Бүгін</a>
+    <a class="btn" data-day="1" href="https://wa.me/77759798535" data-ru="Завтра">Ертең</a>
+    <a class="btn" data-day="2" href="https://wa.me/77759798535" data-ru="Другой день">Басқа күні</a>
+   </div>
+   <a class="btn line" data-day="3" href="https://wa.me/77759798535" data-ru="Другой город: онлайн, 5 000 ₸">Басқа қала: онлайн, 5 000 ₸</a>
+   <a class="wa plain" id="ask" href="https://wa.me/77759798535" data-ru="Сначала спросить в чате">Алдымен чатта сұрау</a>
+   <p class="note" data-ru="Сообщение напишется само, останется отправить. В офисе в Астане первая консультация бесплатно.">Хабарлама өзі жазылады, тек жіберіңіз. Астанадағы кеңседе алғашқы кеңес тегін.</p>
+  </div>
+ </form>
+</div></section>
+
+<section class="band" id="clients"><div class="in">
+ <div class="count"><b>185</b><h2 data-ru="семей получили ключи вместе с JARYQ BASPANA">отбасы JARYQ BASPANA арқылы кілтін алды</h2></div>
+ <div class="keys" id="keys"></div>
+ <p class="note" data-ru="Фото публикуются с согласия клиентов">Фотолар клиенттердің келісімімен жарияланады</p>
+ <div class="cases" id="cases" hidden></div>
+ <div class="say">
+  <blockquote>Сыздерге улкен Рахмет! Басынан аягына дейн Бызбен Бырге болып, комектесып жаткандарынызга</blockquote>
+  <blockquote>Я не знаю даже Сыздер болмасаныздар как бы мы взяли</blockquote>
+  <blockquote>Адал жұмыстарыңыздың жемісін көре беріңіздер! Клиенттеріңіз көөп болсын</blockquote>
+ </div>
+ <p class="note" data-ru="Из сообщений клиентов в WhatsApp, орфография сохранена">Клиенттердің WhatsApp хабарламаларынан, жазылуы сақталған</p>
+</div></section>
+
+<section class="band pale founders"><div class="in who">
+ <figure><img src="img/zhansultan.webp" alt="Жансұлтан Өміржанұлы"><figcaption>Жансұлтан Өміржанұлы<br><a href="https://www.instagram.com/zhansultan_omirzhan">@zhansultan_omirzhan</a></figcaption></figure>
+ <figure><img src="img/aruzhan.webp" alt="Аружан Уйсунбай"><figcaption>Аружан Уйсунбай<br><a href="https://www.instagram.com/aruzhan_uisunbay">@aruzhan_uisunbay</a></figcaption></figure>
+ <div><h2 data-ru="Вас встретят сами основатели">Сізді негізін қалаушылар қарсы алады</h2>
+ <p class="lead" data-ru="Мы сами принимаем решения и лично работаем с каждым клиентом до получения ключей.">Шешімді өзіміз қабылдаймыз және кілт алғанға дейін әр клиентпен жеке жұмыс істейміз.</p></div>
+</div></section>
+
+<section class="band navy" id="how"><div class="in">
+ <h2 data-ru="От первой встречи до ключей">Алғашқы кездесуден кілтке дейін</h2>
+ <p class="lead" data-ru="Обычно заканчиваем свою работу за 1 неделю. Точный срок зависит от банка и ваших документов.">Әдетте өз жұмысымызды 1 аптада аяқтаймыз. Нақты мерзім банк пен құжаттарыңызға байланысты.</p>
+ <ol class="steps">
+  <li><h3 data-ru="Консультация">Кеңес</h3><p data-ru="Разбираем доход, кредиты и взнос. В офисе бесплатно.">Табыс, несие және жарнаны талдаймыз. Кеңседе тегін.</p></li>
+  <li><h3 data-ru="Анализ по 8 банкам">8 банк бойынша талдау</h3><p data-ru="Выбираем программу под вашу ситуацию.">Жағдайыңызға сай бағдарламаны таңдаймыз.</p></li>
+  <li><h3 data-ru="Договор">Келісімшарт</h3><p data-ru="Фиксируем стоимость и условия возврата.">Құны мен қайтару шартын бекітеміз.</p></li>
+  <li><h3 data-ru="Банк и жильё">Банк және баспана</h3><p data-ru="Подаём заявку, проверяем документы на квартиру.">Өтінім береміз, пәтер құжаттарын тексереміз.</p></li>
+  <li><h3 data-ru="Ключи">Кілт</h3><p data-ru="Остаёмся с вами до самого конца.">Соңына дейін қасыңызда боламыз.</p></li>
+ </ol>
+</div></section>
+
+<section class="band pay" id="price"><div class="in two">
+ <div>
+  <h2 data-ru="Платите в два этапа">Төлем екі кезеңге бөлінеді</h2>
+  <b>50/50</b>
+  <p data-ru="Стоимость зависит от вашей ситуации и программы. Точную сумму назовём на бесплатной консультации и закрепим в договоре.">Құны жағдайыңыз бен бағдарламаға байланысты. Нақты соманы тегін кеңесте айтып, келісімшартта бекітеміз.</p>
+ </div>
+ <div>
+  <h3 data-ru="Что входит, кроме заявки в банк">Банкке өтінімнен бөлек не кіреді</h3>
+  <ul class="does">
+   <li data-ru="Проверяем юридическую чистоту документов на жильё">Үй құжатының заңды қауіпсіздігін тексереміз</li>
+   <li data-ru="Следим, чтобы банк не занизил оценку">Банк бағалау құнын төмендетпеуін қадағалаймыз</li>
+   <li data-ru="Ищем скидку у застройщика и торгуемся с продавцом">Құрылыс компаниясынан жеңілдік іздеп, сатушымен саудаласамыз</li>
+   <li data-ru="Вы не платите комиссию риелтору">Риелтор комиссиясын төлемейсіз</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="band pale tight"><div class="in">
+ <h3 data-ru="Банки, с которыми работаем">Біз жұмыс істейтін банктер</h3><div class="run"><ul class="logos right" id="banks"></ul></div>
+ <h3 data-ru="Строительные компании">Құрылыс компаниялары</h3><div class="run"><ul class="logos left" id="devs"></ul></div>
+</div></section>
+
+<section class="band" id="faq"><div class="in two">
+ <h2 data-ru="Частые вопросы">Жиі қойылатын сұрақтар</h2>
+ <div>
+  <details open><summary data-ru="Вы гарантируете одобрение?">Мақұлдауға кепілдік бересіздер ме?</summary><p data-ru="Нет, решение принимает банк. Мы готовим вас к заявке и подбираем подходящую программу. Если банк откажет, оплату вернём по условиям договора.">Жоқ, шешімді банк қабылдайды. Біз сізді өтінімге дайындап, сай бағдарламаны таңдаймыз. Банк бас тартса, төлемді келісімшарт бойынша қайтарамыз.</p></details>
+  <details><summary data-ru="Мне уже отказывали. Есть смысл приходить?">Маған бұрын бас тартқан. Келудің мәні бар ма?</summary><p data-ru="Да, приходите до новой заявки. Посмотрим, в чём могла быть причина и какие варианты остались.">Иә, жаңа өтінім бермей тұрып келіңіз. Себебі неде болуы мүмкін екенін және қандай жол қалғанын қараймыз.</p></details>
+  <details><summary data-ru="Сколько времени это занимает?">Қанша уақыт алады?</summary><p data-ru="Обычно заканчиваем свою работу за 1 неделю. Точный срок зависит от банка и от того, как быстро вы соберёте документы.">Әдетте өз жұмысымызды 1 аптада аяқтаймыз. Нақты мерзім банкке және құжаттарды қаншалықты тез жинайтыныңызға байланысты.</p></details>
+  <details><summary data-ru="Сколько стоят ваши услуги?">Қызмет құны қанша?</summary><p data-ru="Зависит от вашей ситуации, программы и объёма работы. Точную сумму назовём на консультации и закрепим в договоре.">Жағдайыңызға, бағдарламаға және жұмыс көлеміне байланысты. Нақты соманы кеңесте айтып, келісімшартта бекітеміз.</p></details>
+  <details><summary data-ru="С кем я заключаю договор?">Келісімшартты кіммен жасаймын?</summary><p data-ru="С ТОО «Жарық-2017», БИН 170440020903. JARYQ BASPANA — название, под которым мы работаем.">«Жарық-2017» ЖШС-мен, БСН 170440020903. JARYQ BASPANA — біз жұмыс істейтін атау.</p></details>
+  <details><summary data-ru="Я не могу приехать в офис">Кеңсеге келе алмаймын</summary><p data-ru="Можно провести консультацию онлайн, она стоит 5 000 ₸. В офисе первая консультация бесплатная.">Онлайн кеңес алуға болады, құны 5 000 ₸. Кеңседегі алғашқы кеңес тегін.</p></details>
+ </div>
+</div></section>
+
+<section class="band navy" id="visit"><div class="in visit">
+ <div>
+  <h2 data-ru="Приходите, разберём вашу ситуацию">Келіңіз, жағдайыңызды бірге талдайық</h2>
+  <p class="lead" data-ru="Первая консультация в офисе бесплатная. Если решаете вместе с супругом или супругой, приходите вдвоём.">Кеңседегі алғашқы кеңес тегін. Жұбайыңызбен бірге шешсеңіз, бірге келіңіздер.</p>
+  <div class="go">
+   <p class="ask" data-ru="Когда вам удобно прийти?">Қай күні келгеніңіз ыңғайлы?</p>
+   <div class="days">
+    <a class="btn" data-day="0" href="https://wa.me/77759798535" data-ru="Сегодня">Бүгін</a>
+    <a class="btn" data-day="1" href="https://wa.me/77759798535" data-ru="Завтра">Ертең</a>
+    <a class="btn" data-day="2" href="https://wa.me/77759798535" data-ru="Другой день">Басқа күні</a>
+   </div>
+   <a class="btn line" data-day="3" href="https://wa.me/77759798535" data-ru="Другой город: онлайн, 5 000 ₸">Басқа қала: онлайн, 5 000 ₸</a>
+   <a class="btn gis" href="https://2gis.kz/astana/firm/70000001119072055"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.2 5.4 8.3 6.6 12a.95.95 0 0 0 1.8 0c1.2-3.7 6.6-6.8 6.6-12A7.5 7.5 0 0 0 12 2zm0 4.7a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/></svg><span data-ru="Найти нас в 2ГИС">Бізді 2ГИС-тен табыңыз</span></a>
+  </div>
+ </div>
+ <dl>
+  <dt data-ru="Адрес">Мекенжай</dt><dd data-ru="Астана, ул. Сарайшық, 6, НП 12">Астана, Сарайшық к-сі, 6, НП 12</dd>
+  <dt data-ru="Время работы">Жұмыс уақыты</dt><dd data-ru="10:00–19:00, без выходных">10:00–19:00, демалыссыз</dd>
+  <dt>WhatsApp</dt><dd><a href="https://wa.me/77759798535">+7 775 979 85 35</a><br><a href="https://wa.me/77776901707">+7 777 690 17 07</a></dd>
+ </dl>
+</div></section>
+</main>
+<footer><p data-ru="ТОО «Жарық-2017», БИН 170440020903, Астана. Решение о выдаче ипотеки принимает банк.">«Жарық-2017» ЖШС, БСН 170440020903, Астана. Ипотека беру туралы шешімді банк қабылдайды.</p></footer>
+<div class="bar" id="bar"><a class="btn wa" id="barbtn" href="https://wa.me/77759798535">Сұрақ қою</a></div>
+
+<script>
+{
+const PHONE='77759798535';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const banks=['Отбасы банк','Halyk Bank','Freedom Bank','Bereke Bank','Bank RBK','Altyn Bank','CenterCredit','Nurbank'];
+const devs=['BI Group','Sat-NS','Sardar Group','Sensata Group','Beles','Aiva','Ulytau Group','Bazis','NAK','Baqyt Group','Svoydom'];
+// Ряд повторяется 4 раза, чтобы лента шла без разрыва
+const logos=(a,p)=>[0,1,2,3].map(c=>a.map((n,i)=>`<li${c?' aria-hidden="true"':''}><img src="img/${p}${i+1}.webp" alt="${c?'':n}"></li>`).join('')).join('');
+$('#banks').innerHTML=logos(banks,'b');
+$('#devs').innerHTML=logos(devs,'d');
+$('#keys').innerHTML=[1,2,5,6,9,4,7,8,12,13,15,16,3,11,10,14].map(n=>`<img src="img/k${n}.webp" alt="JARYQ BASPANA" loading="lazy">`).join('');
+
+// Реальные истории клиентов. Блок появится на сайте, когда здесь будет хотя бы одна.
+// Пример: {kk:['Не кедергі болды','Не істедік, қандай пәтер алды'],ru:['Что мешало','Что сделали, что купили']}
+const cases=[];
+const answers={
+ p1:{kk:'Бағдарламалардың талабы әртүрлі. 8 банк бойынша қайсысы сай келетінін тексереміз.',ru:'У программ разные требования. Проверим по 8 банкам, какая вам подойдёт.'},
+ p2:{kk:'Қандай табысты растауға болатынын және қосалқы қарыз алушы керек пе, соны қараймыз.',ru:'Посмотрим, какой доход можно подтвердить и нужен ли созаёмщик.'},
+ p3:{kk:'Жарнасы аз бағдарламаларды және жарнаға қандай қаражат жарайтынын қараймыз.',ru:'Посмотрим программы с меньшим взносом и какие средства можно на него направить.'},
+ p4:{kk:'Жүктемеңізді есептеп, өтінімге дейін қай несиені жапқан дұрыс екенін айтамыз.',ru:'Посчитаем нагрузку и подскажем, какой кредит лучше закрыть до заявки.'},
+ p5:{kk:'Баспанасы барларға да қандай бағдарлама бар екенін қараймыз.',ru:'Посмотрим, какие программы доступны тем, у кого уже есть жильё.'},
+ p6:{kk:'Банк нені көріп тұрғанын талдап, қазір өтінім беру керек пе, әлде алдымен дайындалу керек пе, соны айтамыз.',ru:'Разберём, что видит банк, и скажем, подавать сейчас или сначала подготовиться.'},
+ p7:{kk:'8 банктің шарттарын салыстырып, сізге тиімді 1–2 нұсқаны көрсетеміз.',ru:'Сравним условия 8 банков и покажем 1–2 выгодных для вас варианта.'}};
+const bar={kk:['Сұрақ қою','Жағдайымды жіберу'],ru:['Задать вопрос','Отправить мою ситуацию']};
+const ask={kk:'Сайтыңызды қарадым, сұрағым бар.',ru:'Я с вашего сайта, есть вопрос.'};
+const seenSite={kk:'Сайтыңызды қарадым.',ru:'Я с вашего сайта.'};
+const what={kk:'Маған қандай нұсқа сай келеді?',ru:'Какие варианты мне подойдут?'};
+const visit={kk:['Кеңсеге бүгін келгім келеді. Қай уақыт бос?','Кеңсеге ертең келгім келеді. Қай уақыт бос?','Кеңсеге келгім келеді. Қай күндер бос?','Мен басқа қаладанмын, онлайн кеңес алғым келеді. Қай уақыт бос?'],
+ ru:['Хочу прийти в офис сегодня. Какое время свободно?','Хочу прийти в офис завтра. Какое время свободно?','Хочу прийти в офис. Какие дни свободны?','Я из другого города, хочу онлайн-консультацию. Какое время свободно?']};
+const intro={kk:'Менің жағдайым: ',ru:'Моя ситуация: '};
+const texts=$$('[data-ru]').map(e=>({e,kk:e.textContent,ru:e.dataset.ru}));
+const alts=$$('[data-ru-alt]').map(e=>({e,kk:e.alt,ru:e.dataset.ruAlt}));
+let lang='kk';
+const url=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+function links(){
+  const on=$$('#pick input:checked'),name=i=>i.nextElementSibling.textContent;
+  const my=on.length?intro[lang]+on.map(i=>name(i).toLowerCase()).join(', ')+'.':'';
+  $$('.wa').forEach(a=>a.href=url(my?`${seenSite[lang]} ${my} ${what[lang]}`:ask[lang]));
+  $$('[data-day]').forEach(a=>a.href=url([my,visit[lang][a.dataset.day]].filter(Boolean).join(' ')));
+  $$('[data-day="0"]').forEach(a=>a.hidden=new Date().getHours()>=17); // офис до 19:00
+  $('#barbtn').textContent=bar[lang][on.length?1:0];
+  $('#hint').hidden=on.length>0;$('#next').hidden=!on.length;
+  $('#ans').innerHTML=on.map(i=>`<li><b>${name(i)}</b>${answers[i.id][lang]}</li>`).join('');
+  $('#cases').hidden=!cases.length;
+  $('#cases').innerHTML=cases.map(c=>`<article><h3>${c[lang][0]}</h3><p>${c[lang][1]}</p></article>`).join('');
+}
+function setLang(l){
+  lang=l;document.documentElement.lang=l;
+  texts.forEach(t=>t.e.textContent=t[l]);
+  alts.forEach(t=>t.e.alt=t[l]);
+  for(const k of['kk','ru'])$('#l-'+k).setAttribute('aria-pressed',k===l);
+  try{localStorage.setItem('jb-lang',l)}catch{}
+  links();
+}
+$('#l-kk').onclick=()=>setLang('kk');
+$('#l-ru').onclick=()=>setLang('ru');
+$('#pick').addEventListener('change',e=>{
+  if(e.target.checked)$$('#pick input').forEach(i=>{if((e.target.id==='p7')!==(i.id==='p7'))i.checked=false});
+  links();
+});
+$('#pick').addEventListener('submit',e=>e.preventDefault());
+
+// Бегущие строки: банки вправо, застройщики влево. Палец или мышь останавливают, потом лента едет дальше
+function strip(box,speed){
+  const row=box.firstElementChild;let x=0,last=0,hold=0,hover=false,shown=false;
+  const wait=()=>hold=performance.now()+2000;
+  for(const e of['touchstart','touchmove','wheel'])box.addEventListener(e,wait,{passive:true});
+  box.addEventListener('pointerenter',e=>hover=e.pointerType==='mouse');
+  box.addEventListener('pointerleave',()=>hover=false);
+  new IntersectionObserver(e=>shown=e[0].isIntersecting).observe(box);
+  const step=t=>{
+    const part=row.offsetWidth/4,dt=Math.min(t-last,50);last=t;
+    if(hover||t<hold)x=box.scrollLeft;
+    else if(shown){x+=speed*dt/1000;if(x<part*.5)x+=part;if(x>part*1.5)x-=part;box.scrollLeft=x}
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){strip($('#banks').parentElement,-34);strip($('#devs').parentElement,34)}
+
+// Нижняя кнопка прячется, пока на экране видна такая же
+const seen=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('#bar').classList.toggle('off',seen.size>0)});
+io.observe($('#cta'));io.observe($('#ask'));
+
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({on:$$('#pick input:checked').map(i=>i.id)}));
+function start(d){
+  (d?.on||[]).forEach(id=>{const i=document.getElementById(id);if(i)i.checked=true});
+  let l='kk';try{l=localStorage.getItem('jb-lang')||'kk'}catch{}
+  setLang(l==='ru'?'ru':'kk');
+}
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
